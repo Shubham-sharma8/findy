@@ -140,3 +140,10 @@ Contributions, bug reports, and feature requests are welcome! Please read [CONTR
 ## 📄 License
 
 Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
+
+---
+
+## Official Website & Cogify Ecosystem
+
+- **Official Product Page:** [Findy — Plain-English File Search & Space Lens for macOS](https://cogify.me/findy)
+- **All 22 Free Cogify Apps:** [cogify.me/products](https://cogify.me/products) · [cogify.me](https://cogify.me)
